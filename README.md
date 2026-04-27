@@ -22,5 +22,7 @@ O projeto utiliza o **PostgreSQL**, um banco de dados relacional potente, hosped
 3. Configure a variável de ambiente `DATABASE_URL` no seu arquivo `.env`.
 4. Inicie o servidor: `npm start`.
 
+**Link da Documentação da API (Postman):** [https://documenter.getpostman.com/view/52834905/2sBXqGs2uA]
+
 ---
 *Desenvolvido por Ivailton Fernandes como parte do projeto Full Stack.*
